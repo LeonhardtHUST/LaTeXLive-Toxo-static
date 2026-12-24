@@ -61,3 +61,7 @@ py -m http.server 8000
 ```
 http://127.0.0.1:8000/index.html
 ```
+
+## 本分支的许可
+
+本分支中 LeonhardtHUST 自有的新增或修改部分采用 [LyPL-NA v1](LICENSE-LyPL.md)，适用范围见 [NOTICE-LyPL.md](NOTICE-LyPL.md)。上游及其他作者的材料仍适用[原许可证](LICENSE)及各自许可；此前的有效授权不受影响。
